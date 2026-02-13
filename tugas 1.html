@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <title>Document</title>
+    <link
+    href="css/bootstrap.min.css" rel=stylesheet
+    />
+</head>
+<body>
+    <style>
+        .hero {
+            background-image: url("bootstrap/gambar/img.jpg");
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+        }
+
+        .overlay {
+            background-color:black(0, 0, 0, 0,5);
+            min-height: 100vh;
+        }
+    </style>
+    </head>
+    <div class="hero">
+        <div
+        class="overlay d-flex justify-content-center align-items-center text-center">
+    <div class="text-white">
+        <h1 class="display-5 fw-bold"> Sistem Manajemen Siswa</h1>
+        <p class="fs-4">Kelola data kehadiran siswa dengan lebih mudah dan efisien.</p>
+        <button class="btn btn-primary btn-lg">Lihat Tabel</button>
+        <button class="btn btn-outline-light btn-lg">Panduan</button>
+    </div>
+   </div>
+  </div>
+ </div>
+<div class="text-center">
+        <h2> Tabel Data Siswa</h2>
+
+        <table class="table table-bondered table-striped table-hover">
+            <thead>
+                <tr  class="table-light">
+                    <th>No</th>
+                    <th>Foto</th>
+                    <th>Nama</th>
+                    <th>Kelas</th>
+                    <th>Status</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+             <tr>
+                <td>1</td>
+                <td>
+                    <img src="bootstrap/gambar/gambar 2.jpg"
+                    class="rounded-circle img-fluid"
+                    alt="foto profil"
+                    width="80vh"height="80vh">
+                </td>
+                <td>Isti</td>
+                <td>X PPLG 1</td>
+                <td><span class="badge
+                bg-success">Aktif</span>
+                <td> <button class="btn btn-warning">Edit</button> <button class="btn btn-danger">Hapus</button></td>
+
+            </tr>
+            <tr>
+                <td>2</td>
+               <td>
+                    <img src="bootstrap/gambar/IMG-20260130-WA0019.jpg"
+                    class="rounded-circle img-fluid"
+                    alt="foto profil"
+                    width="80h"height="80vh">
+               </td>
+                <td>Farid</td>
+                <td>X PPLG 2</td>
+                <td><span class="badge bg-warning">izin</span></td>
+                <td> <button class="btn btn-warning">Edit</button> <button class="btn btn-danger">Hapus</button></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>
+                    <img src="bootstrap/gambar/gambar 3.jpg"
+                    class="rounded-circle img-fluid"
+                    alt="foto profil"
+                    width="80vh" height="80vh">
+               </td>
+                <td>Dila</td>
+                <td>X PPLG 3</td>
+                <td><span class="badge bg-danger">Alfa</span></td>
+                <td> <button class="btn btn-warning">Edit</button> <button class="btn btn-danger">Hapus</button></td>
+            </tr>
+            </tr>
+            
+        </tbody>
+        </table>
+    <br />
+    <button class="btn btn-primary btn-lg">Simpan</button>
+    <button class="btn btn-outline-info btn-ig">Detail</button>
+    <div />
+</html>
